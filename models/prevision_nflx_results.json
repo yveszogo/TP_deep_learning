@@ -1,0 +1,12 @@
+{
+  "horizon": 20,
+  "sigma_validation": 0.02151060287293611,
+  "dernier_jour": "2026-12-04",
+  "derniere_cloture": 57.97999954223633,
+  "verification_test": {
+    "n_essais": 20,
+    "erreur_moyenne_j20_lstm": 8.076429956954708,
+    "erreur_moyenne_j20_naif": 7.658499145507813,
+    "taux_couverture": 0.97
+  }
+}

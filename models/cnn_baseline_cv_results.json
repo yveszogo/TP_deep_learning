@@ -1,0 +1,173 @@
+{
+  "modele": "CNN de base (sans régularisation)",
+  "methode": "validation croisée stratifiée 5 plis sur Train + Validation (1023 images), Test non utilisé",
+  "environnement": "Python 3.15.2, PyTorch 2.15.0+cpu, Windows",
+  "duree_s": 2581.1,
+  "plis": [
+    {
+      "Pli": 1,
+      "Images mesurées": 205,
+      "Meilleure époque": 9,
+      "Perte pondérée": 0.8547867211667803,
+      "Accuracy": 0.7268292682926829,
+      "Accuracy équilibrée": 0.6272888495943416,
+      "F1 macro": 0.6144502300025556,
+      "Rappel actinic keratosis": 0.5217391304347826,
+      "Rappel basal cell carcinoma": 0.68,
+      "Rappel dermatofibroma": 0.42105263157894735,
+      "Rappel melanoma": 0.8863636363636364
+    },
+    {
+      "Pli": 2,
+      "Images mesurées": 205,
+      "Meilleure époque": 3,
+      "Perte pondérée": 0.9462118519736433,
+      "Accuracy": 0.6439024390243903,
+      "Accuracy équilibrée": 0.5604789889744123,
+      "F1 macro": 0.5387315178063175,
+      "Rappel actinic keratosis": 0.5652173913043478,
+      "Rappel basal cell carcinoma": 0.52,
+      "Rappel dermatofibroma": 0.3157894736842105,
+      "Rappel melanoma": 0.8409090909090909
+    },
+    {
+      "Pli": 3,
+      "Images mesurées": 205,
+      "Meilleure époque": 2,
+      "Perte pondérée": 1.0044528631485863,
+      "Accuracy": 0.7073170731707317,
+      "Accuracy équilibrée": 0.5584551175369252,
+      "F1 macro": 0.5519656640529282,
+      "Rappel actinic keratosis": 0.5217391304347826,
+      "Rappel basal cell carcinoma": 0.8,
+      "Rappel dermatofibroma": 0.10526315789473684,
+      "Rappel melanoma": 0.8068181818181818
+    },
+    {
+      "Pli": 4,
+      "Images mesurées": 204,
+      "Meilleure époque": 6,
+      "Perte pondérée": 0.9347736766902022,
+      "Accuracy": 0.7254901960784313,
+      "Accuracy équilibrée": 0.6537184458010229,
+      "F1 macro": 0.6430285563592526,
+      "Rappel actinic keratosis": 0.5454545454545454,
+      "Rappel basal cell carcinoma": 0.75,
+      "Rappel dermatofibroma": 0.5263157894736842,
+      "Rappel melanoma": 0.7931034482758621
+    },
+    {
+      "Pli": 5,
+      "Images mesurées": 204,
+      "Meilleure époque": 6,
+      "Perte pondérée": 0.8798641238513607,
+      "Accuracy": 0.7549019607843137,
+      "Accuracy équilibrée": 0.6615750019726978,
+      "F1 macro": 0.6545396285478364,
+      "Rappel actinic keratosis": 0.6086956521739131,
+      "Rappel basal cell carcinoma": 0.72,
+      "Rappel dermatofibroma": 0.42105263157894735,
+      "Rappel melanoma": 0.896551724137931
+    }
+  ],
+  "resume": {
+    "Accuracy": {
+      "Moyenne": 0.71168818747011,
+      "Écart-type": 0.04153670758111394,
+      "IC bas": 0.6601135530627235,
+      "IC haut": 0.7632628218774965
+    },
+    "Accuracy équilibrée": {
+      "Moyenne": 0.61230328077588,
+      "Écart-type": 0.049882029784037475,
+      "IC bas": 0.5503665602357128,
+      "IC haut": 0.6742400013160472
+    },
+    "F1 macro": {
+      "Moyenne": 0.6005431193537781,
+      "Écart-type": 0.052665183799773294,
+      "IC bas": 0.5351506566708155,
+      "IC haut": 0.6659355820367407
+    },
+    "Rappel actinic keratosis": {
+      "Moyenne": 0.5525691699604743,
+      "Écart-type": 0.036268995247286856,
+      "IC bas": 0.5075352643108948,
+      "IC haut": 0.5976030756100539
+    },
+    "Rappel basal cell carcinoma": {
+      "Moyenne": 0.694,
+      "Écart-type": 0.1066770828247567,
+      "IC bas": 0.5615429068230985,
+      "IC haut": 0.8264570931769014
+    },
+    "Rappel dermatofibroma": {
+      "Moyenne": 0.3578947368421052,
+      "Écart-type": 0.1596394830326642,
+      "IC bas": 0.1596761380685854,
+      "IC haut": 0.556113335615625
+    },
+    "Rappel melanoma": {
+      "Moyenne": 0.8447492163009404,
+      "Écart-type": 0.04619538686441954,
+      "IC bas": 0.7873900675482955,
+      "IC haut": 0.9021083650535852
+    }
+  },
+  "hors_pli": {
+    "accuracy": {
+      "valeur": 0.7116324535679375,
+      "ic95": [
+        0.6832844574780058,
+        0.7390029325513197
+      ]
+    },
+    "accuracy équilibrée": {
+      "valeur": 0.6123560276017938,
+      "ic95": [
+        0.5754329911743755,
+        0.6492238212642307
+      ]
+    },
+    "F1 macro": {
+      "valeur": 0.603257096437447,
+      "ic95": [
+        0.5683208667900534,
+        0.6383531461574172
+      ]
+    },
+    "rappel mélanome": {
+      "valeur": 0.8447488584474886,
+      "ic95": [
+        0.8085484315250502,
+        0.8773159067085954
+      ]
+    }
+  },
+  "confusion_matrix_hors_pli": [
+    [
+      63,
+      37,
+      13,
+      1
+    ],
+    [
+      59,
+      261,
+      39,
+      17
+    ],
+    [
+      18,
+      39,
+      34,
+      4
+    ],
+    [
+      12,
+      50,
+      6,
+      370
+    ]
+  ]
+}

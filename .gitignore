@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Données : seules les images de test des 4 classes étudiées sont versionnées
+data/Train/
+data/Test/nevus/
+data/Test/pigmented benign keratosis/
+data/Test/seborrheic keratosis/
+data/Test/squamous cell carcinoma/
+data/Test/vascular lesion/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini

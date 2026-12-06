@@ -1,0 +1,144 @@
+{
+  "modele": "MobileNetV3-Small figé (ImageNet) + tête linéaire",
+  "methode": "validation croisée stratifiée 5 plis sur Train + Validation (1 023 images), memes plis que 03b et 04b",
+  "plis": [
+    {
+      "Pli": 1,
+      "Images mesurées": 205,
+      "Meilleure époque": 57,
+      "Perte pondérée": 0.6588780879974365,
+      "Accuracy": 0.7853658536585366,
+      "Accuracy équilibrée": 0.7286983392275155,
+      "F1 macro": 0.710526343575124,
+      "Rappel actinic keratosis": 0.5217391304347826,
+      "Rappel basal cell carcinoma": 0.8266666666666667,
+      "Rappel dermatofibroma": 0.7368421052631579,
+      "Rappel melanoma": 0.8295454545454546
+    },
+    {
+      "Pli": 2,
+      "Images mesurées": 205,
+      "Meilleure époque": 94,
+      "Perte pondérée": 0.6494167447090149,
+      "Accuracy": 0.8146341463414634,
+      "Accuracy équilibrée": 0.7645868871784203,
+      "F1 macro": 0.7372595555820919,
+      "Rappel actinic keratosis": 0.6956521739130435,
+      "Rappel basal cell carcinoma": 0.7466666666666667,
+      "Rappel dermatofibroma": 0.6842105263157895,
+      "Rappel melanoma": 0.9318181818181818
+    },
+    {
+      "Pli": 3,
+      "Images mesurées": 205,
+      "Meilleure époque": 92,
+      "Perte pondérée": 0.6071961522102356,
+      "Accuracy": 0.8048780487804879,
+      "Accuracy équilibrée": 0.8208120102628113,
+      "F1 macro": 0.75333396756296,
+      "Rappel actinic keratosis": 0.8260869565217391,
+      "Rappel basal cell carcinoma": 0.6533333333333333,
+      "Rappel dermatofibroma": 0.8947368421052632,
+      "Rappel melanoma": 0.9090909090909091
+    },
+    {
+      "Pli": 4,
+      "Images mesurées": 204,
+      "Meilleure époque": 57,
+      "Perte pondérée": 0.6656831502914429,
+      "Accuracy": 0.7549019607843137,
+      "Accuracy équilibrée": 0.7403893746906451,
+      "F1 macro": 0.6928153674875108,
+      "Rappel actinic keratosis": 0.8181818181818182,
+      "Rappel basal cell carcinoma": 0.6842105263157895,
+      "Rappel dermatofibroma": 0.631578947368421,
+      "Rappel melanoma": 0.8275862068965517
+    },
+    {
+      "Pli": 5,
+      "Images mesurées": 204,
+      "Meilleure époque": 98,
+      "Perte pondérée": 0.4663119614124298,
+      "Accuracy": 0.8921568627450981,
+      "Accuracy équilibrée": 0.8572340145716615,
+      "F1 macro": 0.839612190544847,
+      "Rappel actinic keratosis": 0.8695652173913043,
+      "Rappel basal cell carcinoma": 0.88,
+      "Rappel dermatofibroma": 0.7368421052631579,
+      "Rappel melanoma": 0.9425287356321839
+    }
+  ],
+  "resume": {
+    "Accuracy équilibrée": {
+      "Moyenne": 0.7823441251862107,
+      "Écart-type": 0.054867259491358365,
+      "IC bas": 0.7142174243956873,
+      "IC haut": 0.8504708259767341
+    },
+    "F1 macro": {
+      "Moyenne": 0.7467094849505068,
+      "Écart-type": 0.05696027839338026,
+      "IC bas": 0.6759839579417828,
+      "IC haut": 0.8174350119592309
+    },
+    "Rappel actinic keratosis": {
+      "Moyenne": 0.7462450592885376,
+      "Écart-type": 0.1411736867917174,
+      "IC bas": 0.5709547749055678,
+      "IC haut": 0.9215353436715074
+    },
+    "Rappel basal cell carcinoma": {
+      "Moyenne": 0.7581754385964912,
+      "Écart-type": 0.09503604474060588,
+      "IC bas": 0.6401726033103987,
+      "IC haut": 0.8761782738825836
+    },
+    "Rappel dermatofibroma": {
+      "Moyenne": 0.736842105263158,
+      "Écart-type": 0.09846466807299846,
+      "IC bas": 0.6145820718218322,
+      "IC haut": 0.8591021387044837
+    },
+    "Rappel melanoma": {
+      "Moyenne": 0.888113897596656,
+      "Écart-type": 0.055688728509250364,
+      "IC bas": 0.8189672083009762,
+      "IC haut": 0.9572605868923358
+    }
+  },
+  "hors_pli": {
+    "accuracy équilibrée": {
+      "valeur": 0.7821406794091027,
+      "ic95": [
+        0.7477441288903875,
+        0.8142920187336908
+      ]
+    }
+  },
+  "confusion_matrix_hors_pli": [
+    [
+      85,
+      19,
+      7,
+      3
+    ],
+    [
+      49,
+      285,
+      33,
+      9
+    ],
+    [
+      4,
+      16,
+      70,
+      5
+    ],
+    [
+      22,
+      14,
+      13,
+      389
+    ]
+  ]
+}

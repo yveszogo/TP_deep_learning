@@ -1,0 +1,25 @@
+[project]
+name = "tp-deep-learning"
+version = "0.1.0"
+description = "Classification d'images de lésions de la peau (CNN) et prévision du cours Netflix (LSTM) avec PyTorch et Streamlit"
+readme = "README.md"
+authors = [
+    { name = "yveszogo", email = "yveszogo960@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "pillow>=13.0.0",
+    "scikit-learn>=1.9.1",
+    "streamlit>=1.67.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "yfinance>=1.8.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
