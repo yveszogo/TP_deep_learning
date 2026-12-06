@@ -137,7 +137,7 @@ def page_classification():
               delta_color="off", delta_arrow="off")
     m2.metric("Accuracy équilibrée, test", pct(test["test_balanced_accuracy"]), "64 images", delta_color="off", delta_arrow="off")
     m3.metric("F1 macro, validation croisée", pct(cv["resume"]["F1 macro"]["Moyenne"]), "5 plis · 1 023 images", delta_color="off", delta_arrow="off")
-    st.caption("Outil réalisé dans un cadre académique. Il ne remplace pas l'avis d'un dermatologue.")
+    st.caption("Yves ZOGO.")
 
 
 # ================================================================== PRÉVISION
